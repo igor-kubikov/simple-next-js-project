@@ -1,0 +1,7 @@
+@import "@/ui/styles/_variables.scss";
+
+.usersList {
+    display: flex;
+    flex-direction: column;
+    gap: $regular-gap;
+}

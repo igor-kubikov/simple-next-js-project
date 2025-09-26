@@ -1,0 +1,29 @@
+@import "@/ui/styles/_variables.scss";
+
+.header {
+    padding: $regular-gap;
+    background-color: $main-color;
+    display: flex;
+    flex-direction: column;
+    gap: $regular-gap;
+    align-items: flex-start;
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logo {
+        color: #fff;
+    }
+
+    .nav {
+        display: flex;
+        gap: $regular-gap;
+
+        a {
+            color: #fff;
+        }
+    }
+}
